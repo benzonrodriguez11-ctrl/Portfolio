@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Enzo — Audio Editor</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0e0e0e;
+      color: #eaeaea;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 0 24px;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #9a9a9a;
+      margin-bottom: 48px;
+    }
+
+    section {
+      margin-bottom: 64px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+      color: #cfcfcf;
+    }
+
+    .project {
+      margin-bottom: 32px;
+    }
+
+    .project-title {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 8px;
+    }
+
+    p {
+      color: #bdbdbd;
+      max-width: 720px;
+    }
+
+    a {
+      color: #eaeaea;
+      text-decoration: none;
+      border-bottom: 1px solid #444;
+    }
+
+    a:hover {
+      border-bottom-color: #eaeaea;
+    }
+
+    footer {
+      color: #777;
+      font-size: 0.9rem;
+      margin-top: 96px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Enzo</h1>
+      <div class="subtitle">Audio Editor · Sound Designer</div>
+    </header>
+
+    <section>
+      <h2>Selected Work</h2>
+
+      <div class="project">
+        <div class="project-title">Short Film — Psychological Thriller</div>
+        <audio controls>
+          <source src="audio/thriller-sample.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+
+      <div class="project">
+        <div class="project-title">Dialogue Edit — Dramatic Scene</div>
+        <audio controls>
+          <source src="audio/dialogue-sample.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+
+      <div class="project">
+        <div class="project-title">Atmosphere Design — Horror</div>
+        <audio controls>
+          <source src="audio/atmos-sample.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        Audio editor focused on narrative clarity, emotional restraint,
+        and spatial realism. Experience in short films, experimental work,
+        and dialogue-driven storytelling.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        <a href="mailto:your@email.com">your@email.com</a><br/>
+        <a href="https://vimeo.com/yourname">vimeo.com/yourname</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026
+    </footer>
+  </div>
+</body>
+</html>
